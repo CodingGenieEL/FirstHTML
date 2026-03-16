@@ -10,13 +10,19 @@ body {
   line-height: 1.6; 
 }
 
+/* practice branch edit */
 
 header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
   text-align: center;
   margin-bottom: 2vw; 
 }
 
 h1 {
+  
   background-color: #1f3a2f;
   color: #c2b280;
   font-weight: bold;
@@ -26,6 +32,7 @@ h1 {
   margin: 0 auto 2vw auto; 
   border-radius: 8px; 
   width: fit-content;
+  animation: fadeIn 2s ease-in-out;
 }
 
 
@@ -86,6 +93,9 @@ a:hover {
 
 
 form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   margin: 2vw auto;
   padding: 2vw;
   border: 2px solid #2f4f3f;
@@ -112,4 +122,48 @@ button {
 
 button:hover {
   background-color: #2f4f3f;
+}
+
+.projects .content {
+  display: flex;
+  justify-content: space-around;
+  gap: 2vw;
+  flex-wrap: wrap; 
+}
+
+.projects article {
+  
+  flex: 1 1 250px; 
+  background: #f5f5f5;
+  padding: 1vw;
+  border-radius: 6px;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 3vw; 
+  }
+
+  h1 {
+    font-size: 8vw;
+    letter-spacing: 5px;
+  }
+
+  table, form {
+    width: 95%; 
+  }
+
+  input, textarea, button {
+    width: 100%;
+  }
 }
